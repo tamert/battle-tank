@@ -1,0 +1,7 @@
+name=Battle Tank
+author=SquidGodDev
+description=Battle your way through the maze!
+bundleID=com.squidgoddev.bythepier
+version=1.0.1
+buildnumber=1
+imagePath=images/titleCard
