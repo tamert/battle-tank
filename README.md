@@ -42,5 +42,5 @@ To play or modify this game, you need the **Playdate SDK** installed on your com
 *   **Crank:** (If applicable) Rotate Turret/Aim
 
 ## Credits
-*   **Author:** SquidGodDev
+*   **Author:** Tamer Agaoglu
 *   **Version:** 1.0.1

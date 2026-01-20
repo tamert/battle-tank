@@ -1,7 +1,7 @@
 name=Battle Tank
-author=SquidGodDev
+author=Tamer Agaoglu
 description=Battle your way through the maze!
-bundleID=com.squidgoddev.bythepier
+bundleID=com.tameragaoglu.battletank
 version=1.0.1
 buildnumber=1
 imagePath=images/titleCard
